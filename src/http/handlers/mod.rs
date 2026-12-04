@@ -1,0 +1,10 @@
+pub mod categories;
+pub mod dashboard;
+pub mod products;
+pub mod profile;
+pub mod report_exports;
+pub mod reports;
+pub mod sessions;
+pub mod stock_history;
+pub mod stock_in;
+pub mod stock_out;
